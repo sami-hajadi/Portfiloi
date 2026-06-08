@@ -1093,3 +1093,73 @@ main img {
     transform: translateY(-50%);
   }
 }
+
+.missions-portfolio {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    padding: 2rem;
+    background-color: #f8f9fa;
+}
+
+.mission-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.mission-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1a202c;
+    margin: 0;
+}
+
+.star-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.star-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.card-header h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #2d3748;
+}
+
+.letter {
+    font-size: 2.5rem;
+    font-weight: bold;
+    opacity: 0.3;
+}
+
+.letter-s { color: #4299e1; }
+.letter-t { color: #ecc94b; }
+.letter-a { color: #9f7aea; }
+.letter-r { color: #48bb78; }
+
+@media (max-width: 1024px) {
+    .star-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .star-grid {
+        grid-template-columns: 1fr;
+    }
+}
