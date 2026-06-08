@@ -1,0 +1,468 @@
+/* ========================================
+   THEME MINIMAL DARK
+   ======================================== */
+:root {
+  --bg: #050816;
+  --bg-card: #0b1020;
+  --bg-header: #050816;
+  --text: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+  --accent: #22c55e;
+  --border: #111827;
+  --radius: 12px;
+}
+
+/* ========================================
+   RESET & BASE
+   ======================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* ========================================
+   LAYOUT
+   ======================================== */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+section {
+  padding: 3rem 0;
+}
+
+section + section {
+  border-top: 1px solid var(--border);
+}
+
+/* ========================================
+   HEADER
+   ======================================== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg-header);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 0.5rem;
+}
+
+nav a {
+  display: block;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+nav a:hover {
+  color: var(--text);
+  background: #111827;
+}
+
+nav a.active {
+  color: var(--text);
+  background: #111827;
+}
+
+nav a.cta {
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+/* ========================================
+   TYPO
+   ======================================== */
+h1 {
+  font-size: clamp(2.2rem, 3vw, 2.6rem);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 0.35rem;
+}
+
+p {
+  color: var(--text-secondary);
+  margin-bottom: 0.75rem;
+}
+
+strong {
+  color: var(--text);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ========================================
+   HERO (accueil)
+   ======================================== */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.1fr);
+  gap: 2rem;
+  align-items: flex-start;
+  padding: 3.5rem 0 3rem;
+}
+
+.hero-text h2 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  max-width: 34rem;
+}
+
+/* tags */
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.5rem 0;
+}
+
+.tag {
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* actions */
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+/* bloc à propos */
+.hero-card {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+}
+
+.hero-card h3 {
+  margin-bottom: 1rem;
+}
+
+.hero-card ul {
+  list-style: none;
+}
+
+.hero-card li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #111827;
+  color: var(--text-secondary);
+}
+
+.hero-card li:last-child {
+  border-bottom: none;
+}
+
+.hero-card li span {
+  display: inline-block;
+  min-width: 130px;
+  color: var(--text-muted);
+}
+
+/* ========================================
+   BOUTONS
+   ======================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #020617;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.05);
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: var(--border);
+  color: var(--text-secondary);
+}
+
+.btn-outline:hover {
+  background: #111827;
+}
+
+/* ========================================
+   CARDS & GRIDS
+   ======================================== */
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+}
+
+.card ul {
+  list-style: none;
+  margin-top: 0.75rem;
+}
+
+.card li {
+  padding: 0.25rem 0;
+  color: var(--text-secondary);
+}
+
+/* grilles */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ========================================
+   SECTION INTRO
+   ======================================== */
+.section-intro {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 2rem 1.5rem;
+  border: 1px solid var(--border);
+  text-align: left;
+  margin-top: 2rem;
+}
+
+/* ========================================
+   EMPLACEMENTS IMAGES (SIMPLES)
+   ======================================== */
+
+/* Projets récents – juste un bloc simple pour images futures */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.project-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  background: #020617;
+  border: 1px dashed #1f2937;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+/* Compétences – icône optionnelle à gauche */
+.skill-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.skill-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: #020617;
+  border: 1px dashed #1f2937;
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+footer {
+  border-top: 1px solid var(--border);
+  background: var(--bg-header);
+  padding: 1.3rem 0;
+  text-align: center;
+}
+
+footer p {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .hero-card {
+    order: -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav {
+    padding-inline: 1rem;
+  }
+
+  nav a {
+    padding-inline: 0.7rem;
+    font-size: 0.8rem;
+  }
+
+  section {
+    padding: 2.5rem 0;
+  }
+
+  .section-intro {
+    padding-inline: 1.25rem;
+  }
+}
+
+/* Carte de projet (tu peux garder ce que tu avais déjà) */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.project-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;      /* cadre fixe */
+  border-radius: 8px;
+  background: #020617;
+  border: 1px solid #111827;
+  overflow: hidden;          /* important pour couper l'image */
+}
+
+/* Redimensionnement des images dans les cartes */
+.project-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;         /* l’image remplit le cadre et est recadrée proprement */
+  display: block;
+}
+
+/* ========================================
+   COMPETENCES BUT – TOGGLE BUT1 / BUT2
+   ======================================== */
+.but-toggle {
+  display: inline-flex;
+  gap: 0.5rem;
+  margin: 1.5rem 0 2rem;
+  padding: 0.25rem;
+  border-radius: 999px;
+  background: #020617;
+  border: 1px solid var(--border);
+}
+
+.but-toggle-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.45rem 1.2rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.but-toggle-btn.active {
+  background: var(--accent);
+  color: #020617;
+}
+
+.but-panel {
+  display: none;
+  margin-top: 0.5rem;
+}
+
+.but-panel.active {
+  display: block;
+}

@@ -1,0 +1,1095 @@
+/* ========================================
+   THEMES LIGHT / DARK
+   ======================================== */
+
+/* Thème sombre (tes couleurs actuelles) */
+:root,
+html[data-theme="dark"] {
+  --bg: #050816;
+  --bg-card: #0b1020;
+  --bg-header: #050816;
+  --text: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+  --accent: #22c55e;
+  --border: #111827;
+  --radius: 12px;
+
+  --btn-primary-text: #020617;
+  --hero-card-border-bottom: #111827;
+  --project-thumb-bg: #020617;
+  --project-thumb-border-dashed: #1f2937;
+  --skill-icon-bg: #020617;
+  --skill-icon-border: #1f2937;
+
+  --comp-card-bg: #1f2121;
+  --comp-card-text: #f5f5f5;
+  --comp-card-shadow: rgba(0, 0, 0, 0.35);
+
+  --comp-level-bg: #2a2d2f;
+  --comp-level-border: rgba(255, 255, 255, 0.05);
+  --comp-level-current-shadow: rgba(200, 90, 44, 0.5);
+
+  --soft-card-bg: #1f2121;
+  --soft-card-text: #f5f5f5;
+  --soft-card-shadow: rgba(0, 0, 0, 0.3);
+
+  --but-toggle-border-soft: rgba(255, 255, 255, 0.2);
+  --but-toggle-hover-bg: rgba(255, 255, 255, 0.06);
+  --but-toggle-wrapper-bg: rgba(255, 255, 255, 0.04);
+  --but-toggle-wrapper-border: rgba(255, 255, 255, 0.15);
+  --but-toggle-wrapper-shadow: rgba(0, 0, 0, 0.35);
+  --but-toggle-hover-blue: rgba(0, 139, 231, 0.26);
+  --but-toggle-active-bg: #71f7884f;
+  --but-toggle-active-shadow: rgba(27, 63, 27, 0.3);
+
+  --generic-black: #020617;
+  --generic-border-strong: #111827;
+
+  --comp-apport-bg: #152e21;
+  --comp-apport-border-soft: rgba(255, 255, 255, 0.04);
+  --comp-apport-shadow: rgba(0, 0, 0, 0.45);
+
+  --comp-project-border-top: rgba(255, 255, 255, 0.08);
+  --comp-justif-img-border: #111827;
+
+  --color-primary: #22c55e;
+  --color-gray: #6b7280;
+  --color-gray-light: #e5e7eb;
+
+  /* nettoyage du hard‑code */
+  --shadow-toggle-knob: rgba(15, 23, 42, 0.35);
+  --btn-toggle-text-active: #ffffff;
+}
+
+/* Thème clair adouci */
+html[data-theme="light"] {
+  --bg: #f3f4f6;
+  --bg-card: #ffffff;
+  --bg-header: #f9fafb;
+
+  --text: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+
+  --accent: #16a34a;
+  --border: #e5e7eb;
+
+  --btn-primary-text: #020617;
+  --hero-card-border-bottom: #e5e7eb;
+  --project-thumb-bg: #eef2ff;
+  --project-thumb-border-dashed: #d1d5db;
+  --skill-icon-bg: #eef2ff;
+  --skill-icon-border: #d1d5db;
+
+  --comp-card-bg: #f5f5f4;
+  --comp-card-text: #111827;
+  --comp-card-shadow: rgba(15, 23, 42, 0.08);
+
+  --comp-level-bg: #e5e7eb;
+  --comp-level-border: rgba(15, 23, 42, 0.05);
+  --comp-level-current-shadow: rgba(34, 197, 94, 0.25);
+
+  --soft-card-bg: #f5f5f4;
+  --soft-card-text: #111827;
+  --soft-card-shadow: rgba(15, 23, 42, 0.08);
+
+  --but-toggle-border-soft: rgba(15, 23, 42, 0.12);
+  --but-toggle-hover-bg: rgba(15, 23, 42, 0.05);
+  --but-toggle-wrapper-bg: rgba(15, 23, 42, 0.02);
+  --but-toggle-wrapper-border: rgba(15, 23, 42, 0.1);
+  --but-toggle-wrapper-shadow: rgba(15, 23, 42, 0.12);
+  --but-toggle-hover-blue: rgba(37, 99, 235, 0.18);
+  --but-toggle-active-bg: rgba(7, 85, 35, 0.548);
+  --but-toggle-active-shadow: rgba(34, 197, 94, 0.25);
+
+  --generic-black: #f9fafb; /* avant: noir, qui donnait un fond sombre en light */
+  --generic-border-strong: #d1d5db;
+
+  --comp-apport-bg: #edf3ec;
+  --comp-apport-border-soft: rgba(15, 23, 42, 0.04);
+  --comp-apport-shadow: rgba(15, 23, 42, 0.1);
+
+  --comp-project-border-top: rgba(15, 23, 42, 0.06);
+  --comp-justif-img-border: #d1d5db;
+
+  --color-primary: #16a34a;
+  --color-gray: #6b7280;
+  --color-gray-light: #111827;
+
+  --shadow-toggle-knob: rgba(15, 23, 42, 0.15);
+  --btn-toggle-text-active: #ffffff;
+}
+
+/* ========================================
+   RESET & BASE
+   ======================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition:
+    background-color 0.5s ease,
+    color 0.5s ease,
+    border-color 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* ========================================
+   LAYOUT
+   ======================================== */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+section {
+  padding: 3rem 0;
+}
+
+section + section {
+  border-top: 1px solid var(--border);
+}
+
+/* ========================================
+   HEADER
+   ======================================== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg-header);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 0.5rem;
+}
+
+nav a {
+  display: block;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+nav a:hover {
+  color: var(--text);
+  background: var(--border);
+}
+
+nav a.active {
+  color: var(--text);
+  background: var(--border);
+}
+
+nav a.cta {
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+/* ========================================
+   TOGGLE THEME
+   ======================================== */
+.theme-toggle {
+  margin-left: 1rem;
+}
+
+.theme-toggle input[type="checkbox"] {
+  display: none;
+}
+
+.theme-toggle-label {
+  width: 52px;
+  height: 26px;
+  border-radius: 999px;
+  background: var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.2s ease;
+}
+
+.theme-icon {
+  font-size: 14px;
+  z-index: 2;
+}
+
+.theme-icon-dark {
+  opacity: 0.4;
+}
+
+.theme-toggle-label::before {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: var(--bg-card);
+  box-shadow: 0 2px 6px var(--shadow-toggle-knob);
+  left: 3px;
+  transition: transform 0.2s ease;
+}
+
+/* checked = thème clair */
+#theme-toggle-checkbox:checked + .theme-toggle-label {
+  background: var(--accent);
+}
+
+#theme-toggle-checkbox:checked + .theme-toggle-label::before {
+  transform: translateX(24px);
+}
+
+#theme-toggle-checkbox:checked + .theme-toggle-label .theme-icon-light {
+  opacity: 1;
+}
+
+#theme-toggle-checkbox:checked + .theme-toggle-label .theme-icon-dark {
+  opacity: 0.4;
+}
+
+/* ========================================
+   TYPO
+   ======================================== */
+h1 {
+  font-size: clamp(2.2rem, 3vw, 2.6rem);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 0.35rem;
+}
+
+p {
+  color: var(--text-secondary);
+  margin-bottom: 0.75rem;
+}
+
+strong {
+  color: var(--text);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ========================================
+   HERO (accueil)
+   ======================================== */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.1fr);
+  gap: 2rem;
+  align-items: flex-start;
+  padding: 3.5rem 0 3rem;
+}
+
+.hero-text h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  max-width: 34rem;
+}
+
+/* tags */
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.5rem 0;
+}
+
+.tag {
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* actions */
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+/* bloc à propos */
+.hero-card {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  margin-left: -40px;
+}
+
+.hero-card h3 {
+  margin-bottom: 1rem;
+}
+
+.hero-card ul {
+  list-style: none;
+}
+
+.hero-card li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--hero-card-border-bottom);
+  color: var(--text-secondary);
+}
+
+.hero-card li:last-child {
+  border-bottom: none;
+}
+
+.hero-card li span {
+  display: inline-block;
+  min-width: 130px;
+  color: var(--text-muted);
+}
+
+/* ========================================
+   BOUTONS
+   ======================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--btn-primary-text);
+}
+
+.btn-primary:hover {
+  filter: brightness(1.05);
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: var(--border);
+  color: var(--text-secondary);
+}
+
+.btn-outline:hover {
+  background: var(--border);
+}
+
+/* ========================================
+   CARDS & GRIDS
+   ======================================== */
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+}
+
+.card ul {
+  list-style: none;
+  margin-top: 0.75rem;
+}
+
+.card li {
+  padding: 0.25rem 0;
+  color: var(--text-secondary);
+}
+
+/* grilles */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ========================================
+   SECTION INTRO
+   ======================================== */
+.section-intro {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 2rem 1.5rem;
+  border: 1px solid var(--border);
+  text-align: left;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* ========================================
+   EMPLACEMENTS IMAGES (SIMPLES)
+   ======================================== */
+
+/* Projets récents */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.project-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  background: var(--project-thumb-bg);
+  border: 1px solid var(--generic-border-strong);
+  overflow: hidden;
+}
+
+/* Redimensionnement des images dans les cartes */
+.project-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Compétences – icône optionnelle à gauche */
+.skill-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.skill-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: var(--skill-icon-bg);
+  border: 1px dashed var(--skill-icon-border);
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+footer {
+  border-top: 1px solid var(--border);
+  background: var(--bg-header);
+  padding: 1.3rem 0;
+  text-align: center;
+}
+
+footer p {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .hero-card {
+    order: -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav {
+    padding-inline: 1rem;
+  }
+
+  nav a {
+    padding-inline: 0.7rem;
+    font-size: 0.8rem;
+  }
+
+  section {
+    padding: 2.5rem 0;
+  }
+
+  .section-intro {
+    padding-inline: 1.25rem;
+  }
+}
+
+/* ===== PAGE COMPETENCES ===== */
+.section-intro h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Toggle BUT1 / BUT2 */
+.but-toggle-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 1.2rem;
+}
+
+.but-toggle-label {
+  font-size: 0.95rem;
+  color: var(--color-gray);
+}
+
+.but-toggle {
+  display: inline-flex;
+  padding: 0.15rem;
+  border-radius: 999px;
+  background: var(--but-toggle-wrapper-bg);
+  border: 1px solid var(--but-toggle-wrapper-border);
+  box-shadow: 0 6px 18px var(--but-toggle-wrapper-shadow);
+}
+
+.but-toggle-btn {
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: var(--color-gray-light);
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.but-toggle-btn:hover {
+  background: var(--but-toggle-hover-blue);
+  transform: translateY(-1px);
+}
+
+.but-toggle-btn.active {
+  background: var(--but-toggle-active-bg);
+  color: var(--btn-toggle-text-active);
+  box-shadow: 0 0 0 3px var(--but-toggle-active-shadow);
+}
+
+/* Panneaux BUT1 / BUT2 */
+.but-panel {
+  display: none;
+  margin-bottom: 2rem;
+}
+
+.but-panel.active {
+  display: block;
+}
+
+/* Cartes de compétence */
+.comp-card {
+  background: var(--comp-card-bg);
+  color: var(--comp-card-text);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 8px 20px var(--comp-card-shadow);
+}
+
+.comp-card h3 {
+  margin-bottom: 1rem;
+}
+
+/* Tableau 3 colonnes NA / ECA / A */
+.comp-levels {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.comp-level {
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  background: var(--comp-level-bg);
+  border: 1px solid var(--comp-level-border);
+}
+
+.comp-level h4 {
+  font-size: 0.95rem;
+  margin-bottom: 0.4rem;
+}
+
+.comp-level ul {
+  list-style: disc;
+  margin-left: 1.2rem;
+  font-size: 0.9rem;
+}
+
+/* Niveau actuel mis en avant */
+.comp-level.current {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 1px var(--comp-level-current-shadow);
+}
+
+/* Bloc projet lié */
+.comp-project {
+  margin-top: 0.5rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--comp-project-border-top);
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .comp-levels {
+    grid-template-columns: 1fr;
+  }
+}
+
+.soft-skills {
+  margin-bottom: 2.5rem;
+}
+
+.soft-skills h2 {
+  margin-bottom: 1rem;
+}
+
+.soft-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.soft-card {
+  background: var(--soft-card-bg);
+  color: var(--soft-card-text);
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 8px 20px var(--soft-card-shadow);
+}
+
+.soft-card h3 {
+  margin-bottom: 0.4rem;
+  font-size: 1rem;
+}
+
+.soft-card p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 900px) {
+  .soft-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .soft-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Images globales dans main */
+main img {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0.5rem auto;
+  border-radius: 8px;
+  border: 1px solid var(--generic-border-strong);
+}
+
+/* comp apport */
+.comp-apport {
+  background: var(--bg-card);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 1.5rem 1.7rem;
+  margin: 1.5rem 0 2.5rem;
+  box-shadow: 0 10px 26px var(--comp-apport-shadow);
+}
+
+/* petit titre / badge en haut */
+.comp-apport-title {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.comp-apport h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: var(--text);
+}
+
+/* grille façon tableau de préférences */
+.comp-apport-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem 1.5rem;
+}
+
+/* toutes les cartes occupent 1 colonne */
+.comp-apport-item {
+  padding: 0.75rem 0.9rem;
+  border-radius: 10px;
+  background: var(--comp-apport-bg);
+  border: 1px solid var(--comp-apport-border-soft);
+}
+
+.comp-apport-item-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+/* si on a un nombre impair d’items, la dernière passe au centre */
+.comp-apport-item:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  max-width: 60%;
+  justify-self: center;
+}
+
+/* mobile : une seule colonne */
+@media (max-width: 700px) {
+  .comp-apport-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .comp-apport-item:last-child:nth-child(odd) {
+    max-width: 100%;
+    grid-column: auto;
+    justify-self: stretch;
+  }
+}
+
+/* composant de justification */
+.comp-justif {
+  background: var(--bg-card);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 1.3rem 1.5rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.comp-justif h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.comp-justif p {
+  margin-bottom: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* grille d’images de justification */
+.comp-justif-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.comp-justif-images img {
+  max-width: 400px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--comp-justif-img-border);
+  object-fit: cover;
+}
+
+/* en mobile on empile */
+@media (max-width: 640px) {
+  .comp-justif-images {
+    flex-direction: column;
+  }
+
+  .comp-justif-images img {
+    max-width: 100%;
+  }
+}
+
+/* ===== PAGE RECRUTEUR ===== */
+.recruteurPage {
+  width: 1100px;
+}
+
+/* ===== SECTION CULTURE & ÉCRI+ ===== */
+
+.section-content {
+  display: none;
+}
+
+.section-content.active {
+  display: block;
+}
+
+/* titres des sections culture/écri+ */
+.section-content section h2 {
+  margin-bottom: 1.5rem;
+}
+
+/* cartes déjà définies (.card), on renforce un peu le look pour cette page */
+.section-content .card {
+  position: relative;
+  overflow: hidden;
+}
+
+.section-content .card h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* petits bullets dans les listes de cartes */
+.section-content .card ul {
+  list-style: disc;
+  margin-left: 1.2rem;
+}
+
+/* grille loisirs : on ajuste pour que ça respire si beaucoup de cartes */
+.section-content .grid-3 {
+  margin-top: 0.5rem;
+}
+
+/* petits ajustements responsive spécifiques */
+@media (max-width: 700px) {
+  .section-content section {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+}
+
+/* Blocs images dans les cartes Culture / Écri+ */
+.card-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+}
+
+.card-image {
+  background: var(--bg-card); /* avant: var(--generic-black) qui donnait un fond noir en light */
+  border-radius: 8px;
+  border: 1px solid var(--generic-border-strong);
+  overflow: hidden;
+  padding: 0.5rem;
+}
+
+/* images "compressées" mais non coupées */
+.card-image img {
+  width: 100%;
+  height: auto;
+  max-height: 260px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Sur mobile, on laisse respirer un peu plus */
+@media (max-width: 640px) {
+  .card-images {
+    grid-template-columns: 1fr;
+  }
+}
+
+.timeline-container {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 3rem 2rem;
+  margin-top: 2rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+.timeline-nav {
+  position: relative;
+  margin-bottom: 4rem;
+  padding: 0 2rem;
+}
+.timeline-line-bg {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--border);
+  transform: translateY(-50%);
+  z-index: 1;
+}
+.timeline-dots {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+}
+.time-dot {
+  background: var(--bg-card);
+  border: 2px solid var(--border);
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+}
+.time-dot::before {
+  content: attr(data-year);
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.time-dot span {
+  position: absolute;
+  bottom: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+.time-dot:hover, .time-dot.active {
+  border-color: var(--accent);
+  background: var(--accent);
+  box-shadow: 0 0 15px var(--accent);
+}
+.time-dot.active span {
+  color: var(--accent);
+}
+.era-content-wrapper {
+  min-height: 200px;
+  position: relative;
+}
+.era-panel {
+  display: none;
+  animation: slideUp 0.4s ease forwards;
+}
+.era-panel.active {
+  display: block;
+}
+.era-header {
+  margin-bottom: 1.2rem;
+}
+.era-date {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--accent);
+  font-family: monospace;
+  margin-bottom: 0.3rem;
+}
+.era-panel h3 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+.era-panel p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 800px;
+}
+.era-badge {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.4rem 1rem;
+  background: rgba(34, 197, 94, 0.1);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 600px) {
+  .timeline-dots {
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+  }
+  .timeline-line-bg {
+    display: none;
+  }
+  .time-dot::before {
+    left: -60px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .time-dot span {
+    left: 40px;
+    bottom: auto;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}

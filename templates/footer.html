@@ -1,0 +1,36 @@
+<!-- footer.html -->
+<footer style="margin-top: 3rem;">
+  <div class="container">
+    <p>&copy; <?= date('Y'); ?> Sami Hajadi - Portfolio BUT Informatique</p>
+  </div>
+</footer>
+
+<script>
+  const checkbox = document.getElementById('theme-toggle-checkbox');
+  const rootHtml = document.documentElement;
+  const STORAGE_KEY = 'theme';
+
+  // 1) Récupère le thème stocké (si aucun => "light")
+  let savedTheme = localStorage.getItem(STORAGE_KEY);
+  if (savedTheme !== 'light' && savedTheme !== 'dark') {
+    savedTheme = 'light';
+  }
+
+  // 2) Applique le thème initial
+  rootHtml.setAttribute('data-theme', savedTheme);
+
+  // 3) Met l'état du toggle en cohérence
+  //    checked = light, non checked = dark
+  checkbox.checked = (savedTheme === 'light');
+
+  // 4) Quand on clique sur le toggle
+  checkbox.addEventListener('change', () => {
+    const newTheme = checkbox.checked ? 'light' : 'dark';
+    rootHtml.setAttribute('data-theme', newTheme);
+    localStorage.setItem(STORAGE_KEY, newTheme);
+  });
+</script>
+
+<script src="animation.js"></script>
+</body>
+</html>

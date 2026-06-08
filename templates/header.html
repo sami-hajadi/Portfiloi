@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <script>
+    (function () {
+      const STORAGE_KEY = 'theme';
+      const saved = localStorage.getItem(STORAGE_KEY);
+      const prefersDark = window.matchMedia &&
+                          window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const initialTheme = saved || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', initialTheme);
+    })();
+  </script>
+  <title>Portfolio - Sami Hajadi</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Sami Hajadi, étudiant en BUT Informatique - Développeur web et logiciel">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <div class="logo">Sami Hajadi</div>
+    <nav>
+      <ul>
+        <li><a href="index.php?page=accueil">Accueil</a></li>
+        <li><a href="index.php?page=competences">Compétences</a></li>
+        <li><a href="index.php?page=culture">Culture & écri+</a></li>
+        <li><a href="index.php?page=stage">Recherche de stage</a></li>
+        <li><a href="index.php?page=profil">Profil Professionnel</a></li>
+        <li><a href="index.php?page=recruteur" class="cta">Espace recruteur</a></li>
+      </ul>
+    </nav>
+
+    <div class="theme-toggle" style="display: flex;">
+      <p> thème :‎ ‎ </p>
+      <input type="checkbox" id="theme-toggle-checkbox">
+      <label for="theme-toggle-checkbox" class="theme-toggle-label">
+        <span class="theme-icon theme-icon-light">🌙</span>
+        <span class="theme-icon theme-icon-dark">☀️</span>
+      </label>
+    </div>
+  </div>
+</header>
